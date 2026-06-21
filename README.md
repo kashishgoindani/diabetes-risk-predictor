@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Diabetes Risk Predictor - Setup Guide (Step by Step)
 
 Follow these steps in order. Don't skip any step.
@@ -98,3 +99,7 @@ diabetes-predictor/
   requirements.txt         <- list of libraries needed
   README.md                <- this file
 ```
+=======
+# diabetes-risk-predictor
+ML-based diabetes risk prediction app using Logistic Regression &amp; Random Forest, built with Streamlit. Includes EDA, feature engineering, and model comparison dashboard.
+>>>>>>> 26bdc4f094fce5494b2b7ad085f401a0e71414f3
